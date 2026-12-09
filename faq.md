@@ -43,14 +43,17 @@ local elections.
 
 The filing deadlines for local candidates and measures for: 
 
-**The November 5, 2024 election:**
+**The November 3, 2026 election:**
 
 | Reporting Period    |||| FPPC Filing Deadline  |
 | :----------------   |||| :-------------------- |
-| 1/1/2024 – 6/30/24  |||| July 31, 2024         |
-| 7/1/24 – 9/21/24    |||| September 24, 2024    |
-| 9/22/24 – 10/19/24  |||| October 26, 2024      |
-| 10/20/24 – 12/31/24 |||| January 31, 2025      |
+| 1/1/26 – 6/30/26    |||| July 31, 2026         |
+| 7/1/26 – 9/19/26    |||| September 24, 2026    |
+| 9/20/26 – 10/17/26  |||| October 22, 2026      |
+| 10/18/26 – 12/31/26 |||| February 1, 2027      |
+
+The final deadline is February 1, 2027 because the usual January 31 deadline
+falls on a weekend.
 
 In addition to these filing deadlines, contributions of $1,000 or more from
 a single source made to candidate and ballot measure committees within the 90
