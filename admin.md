@@ -1,5 +1,5 @@
 ---
-title: Admin
+title: Historical
 ---
 
 {% assign sorted_elections = site.data.elections.oakland | sort %}
